@@ -1,0 +1,16 @@
+:root {
+  /* COR PRINCIPAL (LARANJA UNIFlow) */
+  --ion-color-primary: #f48121;
+  --ion-color-primary-rgb: 244, 129, 33;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #d6721d;
+  --ion-color-primary-tint: #f59037;
+
+  /* Fundo e texto para o tema escuro */
+  --ion-background-color: #1e1e1e;
+  --ion-background-color-rgb: 18, 18, 18;
+  --ion-text-color: #e7e5e5;
+  --ion-text-color-rgb: 224, 224, 224;
+}
+

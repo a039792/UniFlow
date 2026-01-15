@@ -1,0 +1,7 @@
+{
+  "name": "UniFlow.Frontend",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

@@ -1,0 +1,28 @@
+# ===== FRONTEND (Node/Ionic) =====
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+.cypress/
+
+# ===== BACKEND (.NET) =====
+bin/
+obj/
+*.user
+*.suo
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Logs e temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Env / segredos
+.env
+appsettings.Development.json
+appsettings.json
+Chaves.txt
